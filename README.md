@@ -10,6 +10,11 @@ The LLM server portion is hosted separately as MacOS does not currently allow vi
 
 For added isolation, one could also restrict the client and local LLM server. On MacOS, a tool like [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) should work.
 
+## how to use it?
+
+`docker compose up` will pull two publicly available container images for open-webui and nginx and then start everything up. open-webui (via the nginx proxy) will then be available on **port 3000**.
+
+
 ## traffic flow:
 
 ```
